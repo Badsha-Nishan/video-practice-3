@@ -1,9 +1,72 @@
-.grid{
-    display: grid;
-    gap: 20px;
-    grid-template-columns: repeat(4, 1fr);
+.grid {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(4, 1fr);
+  margin-bottom: 50px;
 }
-.box{
-    background-color: bisque;
-    padding: 20px;
+.box {
+  background-color: bisque;
+  padding: 20px;
+}
+.aside {
+  grid-row: span 5;
+}
+.full {
+  grid-column: span 3;
+}
+
+.grid-1 {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(5, 1fr);
+}
+.box-1 {
+  background-color: cadetblue;
+  padding: 20px;
+}
+.full {
+  grid-column: span 5;
+}
+.nav-2 {
+  grid-row: span 2;
+}
+.main-3 {
+  grid-column: span 3;
+  grid-row: span 2;
+}
+@media screen and (max-width: 1080px) {
+  .grid-1 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .nav-2 {
+    grid-column: span 5;
+  }
+  .sidebar {
+    grid-row: span 2;
+    grid-column: span 2;
+  }
+  .full2 {
+    grid-column: span 3;
+  }
+}
+
+@media screen and (max-width: 578px) {
+  .grid-1 {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .nav-2 {
+    grid-column: span 5;
+  }
+  .sidebar {
+    grid-column: span 5;
+  }
+  .full2 {
+    grid-column: span 5;
+  }
+  .main-3 {
+    grid-column: span 5;
+  }
+  .adv {
+    grid-column: span 5;
+  }
 }
